@@ -9,7 +9,9 @@ import { Api } from '../../../core/services/api';
     <button (click)="loadUsers()">Load Users</button>
 
     <ul>
-      <li *ngFor="let user of users">{{ user.name }}</li>
+      @for (user of users; track user.name) {
+        <li>{{ user.name }}</li>
+      }
     </ul>
   `
 })

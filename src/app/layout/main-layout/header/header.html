@@ -1,1 +1,25 @@
-<p>header works!</p>
+<header class="admin-header">
+  <div class="header-left">
+    <button class="menu-toggle" aria-label="Toggle menu">
+      <span class="hamburger"></span>
+    </button>
+    <div class="brand-logo">Khurki Admin</div>
+  </div>
+
+  <div class="header-right">
+    @if (userDetails) {
+      <div class="user-profile">
+        <div class="avatar">
+          {{ userInitials }}
+        </div>
+        <div class="user-info">
+          <span class="user-name">{{ userDetails.preferred_username || 'Admin User' }}</span>
+          <span class="user-role">{{ isAdmin ? 'Administrator' : 'User' }}</span>
+        </div>
+      </div>
+    }
+    <button (click)="logout()" class="btn-logout" title="Sign Out">
+      <i class="logout-icon"></i> Logout
+    </button>
+  </div>
+</header>

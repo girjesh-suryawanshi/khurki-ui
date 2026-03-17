@@ -1,1 +1,84 @@
-<p>user-list works!</p>
+<div class="users-wrapper">
+  <div class="page-header">
+    <h1 class="page-title">User Management</h1>
+    <div class="page-actions">
+      <button class="btn btn-primary">
+        <i class="icon-plus"></i> Add New User
+      </button>
+    </div>
+  </div>
+
+  <div class="table-card">
+    <div class="table-toolbar">
+      <div class="search-box">
+        <i class="icon-search"></i>
+        <input type="text" placeholder="Search users by name or email..." class="search-input">
+      </div>
+      <div class="filter-actions">
+        <button class="btn btn-outline btn-sm">
+          <i class="icon-filter"></i> Filter
+        </button>
+      </div>
+    </div>
+
+    <div class="table-responsive">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>User</th>
+            <th>Role</th>
+            <th>Status</th>
+            <th>Last Logged In</th>
+            <th class="text-right">Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <div class="user-cell">
+                <div class="avatar bg-purple">JD</div>
+                <div class="user-details">
+                  <span class="user-name">John Doe</span>
+                  <span class="user-email">john.doe@example.com</span>
+                </div>
+              </div>
+            </td>
+            <td>
+              <span class="badge badge-primary">Admin</span>
+            </td>
+            <td>
+              <span class="badge badge-success">Active</span>
+            </td>
+            <td class="text-muted">Today, 10:45 AM</td>
+            <td class="text-right">
+              <button class="btn-icon" title="Edit"><i class="icon-edit"></i></button>
+              <button class="btn-icon btn-icon-danger" title="Delete"><i class="icon-trash"></i></button>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="user-cell">
+                <div class="avatar bg-blue">AS</div>
+                <div class="user-details">
+                  <span class="user-name">Alice Smith</span>
+                  <span class="user-email">alice.smith@example.com</span>
+                </div>
+              </div>
+            </td>
+            <td>
+              <span class="badge badge-secondary">User</span>
+            </td>
+            <td>
+              <span class="badge badge-success">Active</span>
+            </td>
+            <td class="text-muted">Yesterday, 2:15 PM</td>
+            <td class="text-right">
+              <button class="btn-icon" title="Edit"><i class="icon-edit"></i></button>
+              <button class="btn-icon btn-icon-danger" title="Delete"><i class="icon-trash"></i></button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

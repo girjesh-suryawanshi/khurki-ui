@@ -1,1 +1,22 @@
-<p>sidebar works!</p>
+<aside class="admin-sidebar">
+  <nav class="sidebar-nav">
+    <ul class="nav-list">
+      <li class="nav-item">
+        <a routerLink="/dashboard" routerLinkActive="active" class="nav-link">
+          <i class="icon-dashboard"></i>
+          <span>Dashboard</span>
+        </a>
+      </li>
+      
+      @if (isAdmin) {
+        <li class="nav-heading">Administration</li>
+        <li class="nav-item">
+          <a routerLink="/users" routerLinkActive="active" class="nav-link">
+            <i class="icon-users"></i>
+            <span>User Management</span>
+          </a>
+        </li>
+      }
+    </ul>
+  </nav>
+</aside>

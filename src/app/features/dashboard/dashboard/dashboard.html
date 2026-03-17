@@ -1,1 +1,99 @@
-<p>dashboard works!</p>
+<div class="dashboard-wrapper">
+  <div class="page-header">
+    <h1 class="page-title">Dashboard Overview</h1>
+    <div class="page-actions">
+      <button class="btn btn-outline">
+        <i class="icon-calendar"></i> This Week
+      </button>
+      <button class="btn btn-primary">
+        <i class="icon-download"></i> Generate Report
+      </button>
+    </div>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-content">
+        <span class="stat-label">Total Users</span>
+        <h3 class="stat-value">1,248</h3>
+        <p class="stat-trend trend-up">
+          <i class="icon-arrow-up"></i> +12% from last month
+        </p>
+      </div>
+      <div class="stat-icon bg-blue">
+        <i class="icon-users"></i>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-content">
+        <span class="stat-label">Active Sessions</span>
+        <h3 class="stat-value">342</h3>
+        <p class="stat-trend trend-up">
+          <i class="icon-arrow-up"></i> +5% from last month
+        </p>
+      </div>
+      <div class="stat-icon bg-green">
+        <i class="icon-activity"></i>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-content">
+        <span class="stat-label">System Health</span>
+        <h3 class="stat-value">99.9%</h3>
+        <p class="stat-trend trend-neutral">
+          <i class="icon-minus"></i> No change
+        </p>
+      </div>
+      <div class="stat-icon bg-purple">
+        <i class="icon-server"></i>
+      </div>
+    </div>
+  </div>
+
+  <div class="dashboard-content">
+    <div class="card chart-card">
+      <div class="card-header">
+        <h3 class="card-title">Activity Overview</h3>
+      </div>
+      <div class="card-body">
+        <div class="placeholder-chart">
+          <!-- Real chart would go here -->
+          <p>Activity Chart Visualization</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card list-card">
+      <div class="card-header">
+        <h3 class="card-title">Recent Actions</h3>
+      </div>
+      <div class="card-body p-0">
+        <ul class="activity-list">
+          <li class="activity-item">
+            <div class="activity-indicator"></div>
+            <div class="activity-details">
+              <p class="activity-text"><strong>Admin</strong> updated user roles for john.doe</p>
+              <span class="activity-time">10 minutes ago</span>
+            </div>
+          </li>
+          <li class="activity-item">
+            <div class="activity-indicator bg-green"></div>
+            <div class="activity-details">
+              <p class="activity-text">New user registration: <strong>alice.smith</strong></p>
+              <span class="activity-time">2 hours ago</span>
+            </div>
+          </li>
+          <li class="activity-item">
+            <div class="activity-indicator bg-yellow"></div>
+            <div class="activity-details">
+              <p class="activity-text">System backup completed successfully</p>
+              <span class="activity-time">5 hours ago</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
