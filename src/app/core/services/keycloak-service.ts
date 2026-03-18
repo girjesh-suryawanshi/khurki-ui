@@ -23,13 +23,10 @@ export class KeycloakService {
       .set('grant_type', 'password')
       .set('username', username)
       .set('password', password)
-      .set('scope', 'openid');
+      .set('scope', 'openid')
+      .set('client_secret', environment.keycloak.clientSecret);
 
-    const headers = new HttpHeaders({
-      'Content-Type': 'application/x-www-form-urlencoded'
-    });
-
-    return this.http.post(url, body.toString(), { headers }).pipe(
+    return this.http.post(url, body).pipe(
       tap({
         next: (response: any) => {
           console.log('Token exchange successful');
