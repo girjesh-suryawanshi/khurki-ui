@@ -1,19 +1,25 @@
-<aside class="admin-sidebar">
+<aside class="admin-sidebar" [class.collapsed]="isCollapsed">
   <nav class="sidebar-nav">
     <ul class="nav-list">
       <li class="nav-item">
-        <a routerLink="/dashboard" routerLinkActive="active" class="nav-link">
+        <a routerLink="/dashboard" routerLinkActive="active" class="nav-link" title="Dashboard">
           <i class="icon-dashboard"></i>
-          <span>Dashboard</span>
+          @if (!isCollapsed) {
+            <span>Dashboard</span>
+          }
         </a>
       </li>
       
       @if (isAdmin) {
-        <li class="nav-heading">Administration</li>
+        @if (!isCollapsed) {
+          <li class="nav-heading">Administration</li>
+        }
         <li class="nav-item">
-          <a routerLink="/users" routerLinkActive="active" class="nav-link">
+          <a routerLink="/users" routerLinkActive="active" class="nav-link" title="User Management">
             <i class="icon-users"></i>
-            <span>User Management</span>
+            @if (!isCollapsed) {
+              <span>User Management</span>
+            }
           </a>
         </li>
       }
